@@ -1,0 +1,41 @@
+{
+  "sweep_separation": {
+    "description": "Vary inter-cluster distance; fixed k=3, d=2, n=250",
+    "configs": [
+      "heavy_overlap",
+      "moderate_overlap",
+      "mild_separation",
+      "well_separated",
+      "extreme_separation"
+    ]
+  },
+  "sweep_k": {
+    "description": "Vary number of clusters; fixed d=2, n=500, centers on circle",
+    "configs": [
+      "k3",
+      "k5",
+      "k7",
+      "k10"
+    ]
+  },
+  "sweep_dimensionality": {
+    "description": "Vary feature dimensions; fixed k=3, n=500, axis-aligned centers",
+    "configs": [
+      "d2",
+      "d5",
+      "d10",
+      "d20"
+    ]
+  },
+  "sweep_sample_size": {
+    "description": "Vary n for classical solver scaling; fixed k=3, d=2",
+    "configs": [
+      "n50",
+      "n100",
+      "n250",
+      "n500",
+      "n1000",
+      "n2500"
+    ]
+  }
+}

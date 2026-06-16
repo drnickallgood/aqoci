@@ -1,0 +1,32 @@
+{
+  "sweep": "dimensionality",
+  "n": 500,
+  "k": 3,
+  "d": 5,
+  "sigma": 0.5,
+  "spacing": 10.0,
+  "centers": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      20.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "description": "d=5 dimensions, k=3, spacing=10.0 along axis 0"
+}

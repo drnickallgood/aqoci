@@ -1,0 +1,22 @@
+{
+  "sweep": "separation",
+  "n": 250,
+  "k": 3,
+  "d": 2,
+  "sigma": 0.5,
+  "centers": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      10.0,
+      10.0
+    ],
+    [
+      20.0,
+      0.0
+    ]
+  ],
+  "description": "Well separated: center spacing ~14-20, sigma=0.5"
+}

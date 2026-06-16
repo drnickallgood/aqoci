@@ -1,0 +1,22 @@
+{
+  "sweep": "sample_size",
+  "n": 500,
+  "k": 3,
+  "d": 2,
+  "sigma": 0.5,
+  "centers": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      5.0,
+      5.0
+    ],
+    [
+      10.0,
+      0.0
+    ]
+  ],
+  "description": "n=500 samples, moderate separation"
+}

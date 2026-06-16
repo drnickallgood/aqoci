@@ -1,0 +1,5 @@
+sweep,config,n,k,d,sigma,bits,qubo_size,solve_time_s,inertia,iterations,silhouette,homogeneity,completeness,v_measure
+sweep_separation,mild_separation,250,3,2,0.5,3,37500,2925.854,2203.41,3,0.4319,0.5811,0.7334,0.6484
+sweep_separation,mild_separation,250,3,2,0.5,4,58500,3565.634,2204.6107,4,0.4238,0.5811,0.7334,0.6484
+sweep_separation,mild_separation,250,3,2,0.5,5,84000,4265.747,2202.4793,5,0.4328,0.5811,0.7409,0.6513
+sweep_separation,mild_separation,250,3,2,0.5,6,114000,5210.043,2203.3615,3,0.4354,0.5811,0.7347,0.6489

@@ -1,0 +1,12 @@
+sweep,config,n,k,d,sigma,method,inertia,iterations,silhouette,homogeneity,completeness,v_measure
+sweep_dimensionality,d10,500,3,10,0.5,random,1206.5901,3,0.7863,1.0,1.0,1.0
+sweep_dimensionality,d10,500,3,10,0.5,kmeans++,1206.5901,2,0.7863,1.0,1.0,1.0
+sweep_dimensionality,d10,500,3,10,0.5,aqoci_sim,1206.5901,3,0.7863,1.0,1.0,1.0
+sweep_dimensionality,d2,500,3,2,0.5,random,242.2963,3,0.9111,1.0,1.0,1.0
+sweep_dimensionality,d2,500,3,2,0.5,kmeans++,242.2963,2,0.9111,1.0,1.0,1.0
+sweep_dimensionality,d2,500,3,2,0.5,aqoci_tabu,8635.1932,5,0.4854,0.5798,0.7377,0.6493
+sweep_dimensionality,d2,500,3,2,0.5,aqoci_sim,8637.8204,5,0.4828,0.5798,0.7346,0.6481
+sweep_dimensionality,d5,500,3,5,0.5,random,592.4593,2,0.8525,1.0,1.0,1.0
+sweep_dimensionality,d5,500,3,5,0.5,kmeans++,592.4593,2,0.8525,1.0,1.0,1.0
+sweep_dimensionality,d5,500,3,5,0.5,aqoci_tabu,8766.1068,3,0.4281,0.5798,0.7366,0.6489
+sweep_dimensionality,d5,500,3,5,0.5,aqoci_sim,8765.5075,4,0.4283,0.5798,0.7346,0.6481

@@ -1,0 +1,17 @@
+sweep,config,n,k,d,sigma,method,inertia,iterations,silhouette,homogeneity,completeness,v_measure
+sweep_sample_size,n100,100,3,2,0.5,random,50.6538,3,0.8715,1.0,1.0,1.0
+sweep_sample_size,n100,100,3,2,0.5,kmeans++,50.6538,2,0.8715,1.0,1.0,1.0
+sweep_sample_size,n100,100,3,2,0.5,aqoci_tabu,890.9736,5,0.4359,0.5835,0.7332,0.6499
+sweep_sample_size,n100,100,3,2,0.5,aqoci_sim,890.9736,4,0.4359,0.5835,0.7332,0.6499
+sweep_sample_size,n250,250,3,2,0.5,random,123.0974,3,0.8719,1.0,1.0,1.0
+sweep_sample_size,n250,250,3,2,0.5,kmeans++,123.0974,2,0.8719,1.0,1.0,1.0
+sweep_sample_size,n250,250,3,2,0.5,aqoci_tabu,2203.314,3,0.433,0.5811,0.7328,0.6482
+sweep_sample_size,n250,250,3,2,0.5,aqoci_sim,2204.6107,4,0.4238,0.5811,0.7334,0.6484
+sweep_sample_size,n50,50,3,2,0.5,random,21.9223,4,0.8751,1.0,1.0,1.0
+sweep_sample_size,n50,50,3,2,0.5,kmeans++,21.9223,2,0.8751,1.0,1.0,1.0
+sweep_sample_size,n50,50,3,2,0.5,aqoci_tabu,446.6243,4,0.4656,0.5837,0.8388,0.6884
+sweep_sample_size,n50,50,3,2,0.5,aqoci_sim,21.9223,3,0.8751,1.0,1.0,1.0
+sweep_sample_size,n500,500,3,2,0.5,random,242.2963,3,0.8731,1.0,1.0,1.0
+sweep_sample_size,n500,500,3,2,0.5,kmeans++,242.2963,2,0.8731,1.0,1.0,1.0
+sweep_sample_size,n500,500,3,2,0.5,aqoci_tabu,4370.4964,4,0.4354,0.5798,0.7353,0.6483
+sweep_sample_size,n500,500,3,2,0.5,aqoci_sim,4371.2903,6,0.4316,0.5798,0.7343,0.648

@@ -1,0 +1,121 @@
+=== Kmeans Results ===
+
+-- Base , random centers -- 
+
+
+** 20 samples ** 
+
+Num Samples:  20
+Num Clusters:  3
+Centroids:  [[ 2.71858256  0.47816537]
+ [-2.02199278  2.68123716]
+ [ 1.31752976  4.41954794]]
+Iterations:  2
+
+Inertia:  33.944715137557345
+Silhouette Score:  0.5478002135488816
+Homogeneity Score:  0.7391798662883622
+Completeness Score:  0.7440452930743494
+V-measure:  0.7416045996462074
+
+
+** 30 samples **
+
+Num Samples:  30
+Num Clusters:  3
+Centroids:  [[ 1.92884872  3.7468892 ]
+ [-2.09299022  2.88979044]
+ [ 1.62947839  0.35568311]]
+Iterations:  4
+
+Inertia:  43.30601493463453
+Silhouette Score:  0.5631903631144015
+Homogeneity Score:  0.6935825644031117
+Completeness Score:  0.7095029552051385
+V-measure:  0.7014524378530583
+
+
+** 35 samples **
+
+Num Samples:  35
+Num Clusters:  3
+Centroids:  [[-1.71195795  2.80488595]
+ [ 1.50354419  0.65827459]
+ [ 1.6503048   4.1987795 ]]
+Iterations:  5
+
+Inertia:  49.054055587605546
+Silhouette Score:  0.5404844117962923
+Homogeneity Score:  0.8208328392144446
+Completeness Score:  0.8208328392144446
+V-measure:  0.8208328392144446
+
+
+
+
+** 40 samples **
+
+Num Samples:  40
+Num Clusters:  3
+Centroids:  [[ 1.5609254   0.84244839]
+ [ 1.49258738  4.27721966]
+ [-1.66198322  2.66952431]]
+Iterations:  3
+
+Inertia:  56.83238135828276
+Silhouette Score:  0.5239007795724231
+Homogeneity Score:  0.7069753768264706
+Completeness Score:  0.7082170085925991
+V-measure:  0.7075956480311368
+
+
+
+
+** 45 samples **
+
+Num Samples:  45
+Num Clusters:  3
+Centroids:  [[-1.43499434  3.07796146]
+ [ 1.5629551   0.6614816 ]
+ [ 1.51254171  4.3923409 ]]
+Iterations:  2
+
+Inertia:  63.746069715937175
+Silhouette Score:  0.5249543042523043
+Homogeneity Score:  0.7282634348116802
+Completeness Score:  0.7311617981671671
+V-measure:  0.7297097384693817
+
+
+
+** 50 samples **
+
+Num Samples:  50
+Num Clusters:  3
+Centroids:  [[-1.76463842  3.52306053]
+ [ 1.38470379  0.74766619]
+ [ 1.43059325  4.34405079]]
+Iterations:  4
+
+Inertia:  70.59663750498788
+Silhouette Score:  0.5362899464603533
+Homogeneity Score:  0.6561112314765791
+Completeness Score:  0.6575650021849793
+V-measure:  0.6568373124281347
+
+
+** 100 samples **
+
+Num Samples:  100
+Num Clusters:  3
+Centroids:  [[-1.5510878   2.88827923]
+ [ 2.2427373   1.30652003]
+ [ 0.9801637   4.30837857]]
+Iterations:  5
+Inertia:  167.75875127963718
+Silhouette Score:  0.448216009834362
+Homogeneity Score:  0.692447152706235
+Completeness Score:  0.6933814722138959
+V-measure:  0.6929139975030331
+
+
